@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class Test : MonoBehaviour
 {
+    //test
     private void Awake()
     {
         Debug.Log($"On Awake + {gameObject.name}");
